@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 *.pyo
+# Local secrets written by `elevenlabs onboard`
+/.env
